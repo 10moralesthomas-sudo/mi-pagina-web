@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>SketchArt</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Tu CSS -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header class="bg-dark text-white text-center p-3">
+  <h1 class="titulo-principal">🔥 SketchArt 🔥</h1>
+</header>
+
+<!-- NAVBAR con Bootstrap -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <span class="navbar-brand">Dibujos de anime y superhéroes</span>
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="#favorito">Mi dibujo favorito</a></li>
+      <li class="nav-item"><a class="nav-link" href="#venta">Vendo dibujos</a></li>
+      <li class="nav-item"><a class="nav-link" href="#tabla">Tabla de Dibujos</a></li>
+      <li class="nav-item">
+        <a class="nav-link" href="https://youtube.com/@artemaster?si=eeK4A8PY4Xlf_RzO" target="_blank">
+          Youtuber de dibujo
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- MENSAJE OBLIGATORIO -->
+<div class="container mt-3">
+  <div class="alert alert-info text-center">
+    Esta página fue desarrollada usando Bootstrap mediante el uso de componentes.
+  </div>
+</div>
+
+<section class="container mt-4">
+
+  <article class="mb-5">
+    <h2 id="favorito" class="subtitulo">Mi dibujo favorito</h2>
+    <p class="texto-mediano">
+      Entre todos los dibujos que he hecho hay uno en especial que considero mi favorito.
+      Es de Goku Ultra Instinto Signo y me tardé bastante en hacerlo.
+    </p>
+
+    <div class="text-center">
+      <img src="imagenes/dibujo15.jpg" class="img-fluid rounded" alt="Goku Ultra Instinto">
+    </div>
+  </article>
+
+  <article class="mb-5">
+    <h2 id="tabla" class="subtitulo">Tabla de Dibujos</h2>
+
+    <!-- TABLA Bootstrap -->
+    <table class="table table-dark table-striped">
+      <tr>
+        <th>Personajes</th>
+        <th>Tipo</th>
+        <th>Tiempo invertido</th>
+      </tr>
+      <tr>
+        <td>Goku Ultra Instinto</td>
+        <td>Anime</td>
+        <td>10 horas</td>
+      </tr>
+      <tr>
+        <td>Gogeta SSJ Blue</td>
+        <td>Anime</td>
+        <td>8 horas</td>
+      </tr>
+      <tr>
+        <td>Scarlet Spider (Ben Reilly)</td>
+        <td>Superhéroe</td>
+        <td>4 horas</td>
+      </tr>
+    </table>
+  </article>
+
+  <article id="venta" class="mb-5">
+    <h2 class="subtitulo">Vendo dibujos</h2>
+    <p class="texto-mediano">
+      Vendo dibujos y el valor varía dependiendo del material, tamaño y tiempo invertido.
+    </p>
+
+    <!-- BOTÓN Bootstrap -->
+    <button class="btn btn-primary">Contáctame</button>
+  </article>
+
+  <article>
+    <h2 class="subtitulo">¿Desde hace cuánto dibujo?</h2>
+    <p class="texto-mediano">
+      Dibujo desde que tengo memoria. Me encanta el anime y quiero seguir mejorando para que más personas conozcan mi arte.
+    </p>
+
+    <div class="text-center">
+      <img src="imagenes/dibujo1.jpg" class="img-fluid rounded" alt="Gogeta SSJ Blue">
+    </div>
+  </article>
+
+</section>
+
+<!-- ASIDE -->
+<aside id="autor" class="container mt-4 p-3 bg-secondary text-white rounded">
+  <h3>Autor</h3>
+  <p>Thomás David Morales Rincón</p>
+</aside>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-4">
+  Correo: 10morales.thomas@gmail.com <br>
+  Contacto: 3241359353
+</footer>
+
+</body>
+</html>
